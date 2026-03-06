@@ -1,6 +1,17 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator", "SimpleSearchOrchestrator\SimpleSearchOrchestrator.csproj", "{34469193-FA68-42FF-82B0-C71412D2ECE4}"
+# 
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator.Tests", "SimpleSearchOrchestrator.Tests\SimpleSearchOrchestrator.Tests.csproj", "{70E7765D-FE74-4743-8418-E55F9B99EF3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator.Api", "SimpleSearchOrchestrator.Api\SimpleSearchOrchestrator.Api.csproj", "{58A7DD0C-4F81-4A48-8F71-C684A9253AD2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator.Application", "SimpleSearchOrchestrator.Application\SimpleSearchOrchestrator.Application.csproj", "{615E9157-7442-479B-8BF4-03B089791A96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator.Domain", "SimpleSearchOrchestrator.Domain\SimpleSearchOrchestrator.Domain.csproj", "{D3FEAF91-11B4-4D20-8AF1-AA1D573F0054}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator.Infrastructure", "SimpleSearchOrchestrator.Infrastructure\SimpleSearchOrchestrator.Infrastructure.csproj", "{7D4E546E-5194-4D11-8783-AD9F5C376BB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator.SearchEngineClient", "SimpleSearchOrchestrator.SearchEngineClient\SimpleSearchOrchestrator.SearchEngineClient.csproj", "{B838B217-80D1-4FBA-A5C5-A0AA3D3615CB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -8,9 +19,29 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70E7765D-FE74-4743-8418-E55F9B99EF3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70E7765D-FE74-4743-8418-E55F9B99EF3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70E7765D-FE74-4743-8418-E55F9B99EF3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70E7765D-FE74-4743-8418-E55F9B99EF3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58A7DD0C-4F81-4A48-8F71-C684A9253AD2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58A7DD0C-4F81-4A48-8F71-C684A9253AD2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58A7DD0C-4F81-4A48-8F71-C684A9253AD2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58A7DD0C-4F81-4A48-8F71-C684A9253AD2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{615E9157-7442-479B-8BF4-03B089791A96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{615E9157-7442-479B-8BF4-03B089791A96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{615E9157-7442-479B-8BF4-03B089791A96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{615E9157-7442-479B-8BF4-03B089791A96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3FEAF91-11B4-4D20-8AF1-AA1D573F0054}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3FEAF91-11B4-4D20-8AF1-AA1D573F0054}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3FEAF91-11B4-4D20-8AF1-AA1D573F0054}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3FEAF91-11B4-4D20-8AF1-AA1D573F0054}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D4E546E-5194-4D11-8783-AD9F5C376BB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D4E546E-5194-4D11-8783-AD9F5C376BB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D4E546E-5194-4D11-8783-AD9F5C376BB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D4E546E-5194-4D11-8783-AD9F5C376BB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B838B217-80D1-4FBA-A5C5-A0AA3D3615CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B838B217-80D1-4FBA-A5C5-A0AA3D3615CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B838B217-80D1-4FBA-A5C5-A0AA3D3615CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B838B217-80D1-4FBA-A5C5-A0AA3D3615CB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

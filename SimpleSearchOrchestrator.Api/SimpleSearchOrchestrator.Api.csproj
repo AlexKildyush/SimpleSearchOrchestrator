@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SimpleSearchOrchestrator.Application\SimpleSearchOrchestrator.Application.csproj" />
+    <ProjectReference Include="..\SimpleSearchOrchestrator.Domain\SimpleSearchOrchestrator.Domain.csproj" />
+    <ProjectReference Include="..\SimpleSearchOrchestrator.Infrastructure\SimpleSearchOrchestrator.Infrastructure.csproj" />
+    <ProjectReference Include="..\SimpleSearchOrchestrator.SearchEngineClient\SimpleSearchOrchestrator.SearchEngineClient.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+</Project>
