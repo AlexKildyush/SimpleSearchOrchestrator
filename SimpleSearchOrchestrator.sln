@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleSearchOrchestrator", "SimpleSearchOrchestrator\SimpleSearchOrchestrator.csproj", "{34469193-FA68-42FF-82B0-C71412D2ECE4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34469193-FA68-42FF-82B0-C71412D2ECE4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
